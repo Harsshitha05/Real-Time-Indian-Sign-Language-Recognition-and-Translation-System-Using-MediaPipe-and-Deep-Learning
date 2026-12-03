@@ -10,7 +10,7 @@ This work provides a lightweight, affordable, and practical assistive technology
 
 * Real-time gesture recognition using MediaPipe (21 hand landmarks)
 * Dual neural architecture:
-  MLP for character-level gestures (A–Z, 1–9)
+  MLP for character-level gestures (A–Z and 1–9)
   MLP for word-level gestures (common ISL words)
 * Transformer-based grammar correction (T5 model)
 * Multilingual translation using Deep Translator API
